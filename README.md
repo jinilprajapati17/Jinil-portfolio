@@ -1,46 +1,65 @@
-# Jinil Prajapati — Portfolio Website 📊
+# Jinil Prajapati — HR Executive Portfolio
 
-> **Integrated MBA Student (2022–2026) | Silver Oak University, Ahmedabad**  
-> **Actively seeking a Data Analytics Internship**
+> **HR Executive · Talent Acquisition & HR Operations**
+> Integrated MBA (Human Resources), Silver Oak University, Ahmedabad (2022–2026)
 
-🌐 **Live Website**: [https://jinilprajapati17.github.io/Jinil-portfolio/](https://jinilprajapati17.github.io/Jinil-portfolio/)
-
----
-
-## 👨‍💼 About
-
-Welcome to the personal portfolio of **Jinil Prajapati**. This site showcases my academic background, business internship experience, analytics skill set, and resume. 
-
-- **Focus Areas**: Data Analytics, Exploratory Data Analysis, Advanced Excel Modeling, Power BI Dashboards, SQL, and People Analytics.
-- **Education**: Integrated MBA (2022–2026) at Silver Oak University, Ahmedabad.
-- **Key Experience**: 
-  - *Jr. HR Executive Intern* at Abtik Group of Companies (developed KPI tracking dashboards).
-  - *HR Intern* at Parshwanath Enterprise (recruitment pipeline management and candidate tracking).
+🌐 **Live site:** [https://jinilprajapati17.github.io/Jinil-portfolio/](https://jinilprajapati17.github.io/Jinil-portfolio/)
 
 ---
 
-## ✨ Features
+## About
 
-- **Single-Page Smooth Scrolling**: Clean, fluid navigation across all sections with responsive sticky navigation.
-- **Direct Connect Hub**: No clunky forms — direct contact via Email, WhatsApp, LinkedIn, and 1-click Resume PDF download.
-- **Apple Maps Dark Theme**: Ultra-clean, dark slate Leaflet map of Ahmedabad powered by free Esri Canvas tiles with Google Maps one-tap redirect.
-- **Fully SEO Optimized**: Complete meta tags, Open Graph (Facebook/LinkedIn preview), Twitter cards, and Schema.org `Person` JSON-LD structured data.
-- **Fast & Lightweight**: Built with pure HTML5, CSS3, and JavaScript — zero heavy build frameworks, loads instantly.
+Personal portfolio of **Jinil Prajapati**, an HR Executive with 1+ year of hands-on experience in
+Talent Acquisition and HR Operations — end-to-end recruitment, onboarding & documentation,
+HR MIS reporting, and people analytics.
 
----
-
-## 🛠️ Tech Stack
-
-- **Markup & Styling**: HTML5, Vanilla CSS3 (Custom Properties & Responsive Layouts)
-- **Scripting**: Vanilla JavaScript (ES6+)
-- **Map & Icons**: Leaflet.js (Esri World Dark Gray Canvas), Ionicons
-- **Hosting**: GitHub Pages
+- **Experience**
+  - *Jr. HR Executive* — Abtik Group of Companies (Jan 2026 – Present)
+  - *HR Recruiter* — Parshwanath Enterprise (Apr 2025 – Jul 2025)
+- **Education:** Integrated MBA (Human Resources), Silver Oak University, Ahmedabad
+- **Focus:** Talent Acquisition, HR Operations & MIS, People Analytics, Dashboards
 
 ---
 
-## 📬 Contact & Connect
+## Features
 
-- **Email**: [jinilprajapati17@gmail.com](mailto:jinilprajapati17@gmail.com)
-- **Phone / WhatsApp**: [+91 99797 43422](https://wa.me/919979743422)
-- **LinkedIn**: [jinil-prajapati-60a30b301](https://www.linkedin.com/in/jinil-prajapati-60a30b301)
-- **Location**: Ahmedabad, Gujarat, India
+- **Zero external requests** — fonts, icons and images are all self-hosted (no CDN, no Google Fonts,
+  no Leaflet). Total first load is **under 80 KB** and the site works on 2G / offline-cached networks.
+- **Fully responsive** — tested from 320 px phones to 4K desktops, with safe-area support for iPhone notches.
+- **Download-resume button** — one tap downloads `Jinil_Prajapati_Resume.pdf` (also wired from the hero, sidebar and contact cards).
+- **Accessibility** — semantic landmarks, skip link, visible focus rings, 44px tap targets, `prefers-reduced-motion` support.
+- **Print-friendly** — press `Ctrl/Cmd + P` and the site renders a clean, printer-friendly resume.
+- **SEO ready** — Open Graph, Twitter cards and Schema.org `Person` JSON-LD.
+
+---
+
+## Tech stack
+
+Plain **HTML5 + CSS3 + vanilla JavaScript**. No build step, no framework, no dependencies.
+
+```
+index.html
+assets/
+  css/style.css        # all styles incl. responsive + print
+  js/script.js         # nav, copy buttons, scroll reveal (~4 KB)
+  fonts/               # self-hosted Poppins woff2 (24 KB total)
+  images/              # avatar in 3 responsive sizes (WebP + PNG fallback)
+Jinil_Prajapati_Resume.pdf
+```
+
+---
+
+## Deploying (GitHub Pages)
+
+1. Replace the files in your repo with the files in this folder.
+2. Commit and push to `main`.
+3. GitHub Pages rebuilds automatically in ~1 minute.
+
+---
+
+## Contact
+
+- **Email:** [jinilprajapati17@gmail.com](mailto:jinilprajapati17@gmail.com)
+- **Phone / WhatsApp:** [+91 99797 43422](https://wa.me/919979743422)
+- **LinkedIn:** [jinil-prajapati](https://www.linkedin.com/in/jinil-prajapati/)
+- **Location:** Ahmedabad, Gujarat, India
